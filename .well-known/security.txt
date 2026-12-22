@@ -1,0 +1,11 @@
+# security.txt — RFC 9116
+# Yes, the security guy's site has one. Of course it does.
+
+Contact: mailto:harshit.appsec@gmail.com
+Expires: 2027-07-19T00:00:00.000Z
+Preferred-Languages: en, hi
+Canonical: https://iamharshitgupta.github.io/.well-known/security.txt
+Policy: https://iamharshitgupta.github.io/#contact
+
+# Found something? Nice catch — tell me and I'll fix it fast.
+# Responsible disclosure is kind of my whole thing.
